@@ -2,7 +2,7 @@
 
 ## [OpenDotaAPI](https://docs.opendota.com/)
 
-### GET /players/{account_id}
+### /players/{account_id}](https://docs.opendota.com/#tag/players%2Fpaths%2F~1players~1%7Baccount_id%7D%2Fget)
 Output:
 
 `{
