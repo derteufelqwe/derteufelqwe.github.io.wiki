@@ -6,9 +6,9 @@
 Output:
 
 `{
-  "tracked_until": "string",</p>
-  "solo_competitive_rank": "string",</p>
-  "competitive_rank": "string",</p>
+  "tracked_until": "string",
+  "solo_competitive_rank": "string",
+  "competitive_rank": "string",
   "rank_tier": 0,
   "leaderboard_rank": 0,
   "mmr_estimate": {
