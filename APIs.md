@@ -6,7 +6,6 @@
 Output:
 
 `{
-
   "tracked_until": "string",</p>
   "solo_competitive_rank": "string",</p>
   "competitive_rank": "string",</p>
