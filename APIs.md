@@ -5,8 +5,7 @@
 ### GET /players/{account_id}
 Output:
 
-`{  
-
+`{
   "tracked_until": "string",</p>
   "solo_competitive_rank": "string",</p>
   "competitive_rank": "string",</p>
