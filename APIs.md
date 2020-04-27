@@ -4,34 +4,33 @@
 
 ### GET /players/{account_id}
 Output:
-
-`{`
-  `"tracked_until": "string",`
-  `"solo_competitive_rank": "string",`
-  `"competitive_rank": "string",`
-  `"rank_tier": 0,`
-  `"leaderboard_rank": 0,`
-  `"mmr_estimate": {`
-    `"estimate": 0,`
-    `"stdDev": 0,`
-    `"n": 0`
-  `},`
-  `"profile": {`
-    `"account_id": 0,`
-    `"personaname": "string",`
-    `"name": "string",`
-    `"plus": true,`
-    `"cheese": 0,`
-    `"steamid": "string",`
-    `"avatar": "string",`
-    `"avatarmedium": "string",`
-    `"avatarfull": "string",`
-    `"profileurl": "string",`
-    `"last_login": "string",`
-    `"loccountrycode": "string",`
-    `"is_contributor": false`
-  `}`
-`}`
+`{
+  "tracked_until": "string",
+  "solo_competitive_rank": "string",
+  "competitive_rank": "string",
+  "rank_tier": 0,
+  "leaderboard_rank": 0,
+  "mmr_estimate": {
+    "estimate": 0,
+    "stdDev": 0,
+    "n": 0
+  },
+  "profile": {
+    "account_id": 0,
+    "personaname": "string",
+    "name": "string",
+    "plus": true,
+    "cheese": 0,
+    "steamid": "string",
+    "avatar": "string",
+    "avatarmedium": "string",
+    "avatarfull": "string",
+    "profileurl": "string",
+    "last_login": "string",
+    "loccountrycode": "string",
+    "is_contributor": false
+  }
+}`
 
 ### GET /players/{account_id}/peers
 Output:
